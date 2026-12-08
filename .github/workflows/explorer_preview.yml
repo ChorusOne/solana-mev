@@ -9,10 +9,10 @@ jobs:
     runs-on: ubuntu-latest
     if: ${{ github.event.workflow_run.conclusion == 'success' }}
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
         with:
           ref: ${{ github.event.pull_request.head.sha }}
-      - uses: amondnet/vercel-action@v20
+      - uses: amondnet/vercel-action@dd9db4939281edb057f663e490ca254376e55863 # v20.0.2
         with:
           vercel-token: ${{ secrets.VERCEL_TOKEN }} # Required
           github-token: ${{ secrets.GITHUB_TOKEN }} #Optional 
@@ -36,13 +36,13 @@ jobs:
               #echo "$filtered_url" >> .env.preview1 
 
       - name: Fetching Vercel Preview Deployment Link
-        uses: mathiasvr/command-output@v1
+        uses: mathiasvr/command-output@8dbf451add3db114df0114aa5e21a1efef8c5015 # v1.1.0
         id: test1
         with:
           run: |
                echo "$(cat .env.preview1)"
       - name: Fetching PR commit URL
-        uses: mathiasvr/command-output@v1
+        uses: mathiasvr/command-output@8dbf451add3db114df0114aa5e21a1efef8c5015 # v1.1.0
         id: test2
         with:
           run: |
