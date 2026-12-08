@@ -51,7 +51,7 @@ jobs:
                echo "github.com/$USER_NAME/solana/commit/$HEAD_SHA"
       
       - name: Slack Notification4
-        uses: rtCamp/action-slack-notify@master
+        uses: rtCamp/action-slack-notify@133a271f54f5c7a719f2b2c94eb67c03b98dc151 # master
         env:
          SLACK_MESSAGE: ' Vercel Link: ${{ steps.test1.outputs.stdout }} PR Commit: ${{steps.test2.outputs.stdout}}'
          SLACK_TITLE: Vercel "Explorer" Preview Deployment Link , PR Commit
