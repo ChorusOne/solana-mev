@@ -26,7 +26,7 @@ jobs:
     steps:
       - env:
           SLACK_BOT_TOKEN: ${{ secrets.SLACK_NOTIFICATIONS_BOT_TOKEN }}
-        uses: voxmedia/github-action-slack-notify-build@v1
+        uses: voxmedia/github-action-slack-notify-build@3665186a8c1a022b28a1dbe0954e73aa9081ea9e # v1.6.0
         with:
           channel: ${{ secrets.SLACK_CHANNEL }}
           status: FAILED
